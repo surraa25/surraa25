@@ -22,18 +22,6 @@
 
 - **My Portfolio:** [Pportfolio](https://github.com/surraa25/Pportfolio)
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./glancecard/profile-dark.svg">
-    <img src="./glancecard/profile-light.svg" width="100%" alt="GitHub Profile Statistics">
-  </picture>
-</p>
-
----
 
 ### 📫 Connect with me
 
